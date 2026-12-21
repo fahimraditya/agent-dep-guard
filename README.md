@@ -1,4 +1,4 @@
-# agent-dep-guard: A One-Day Delay Tool for Package Updates in AI Coding Agents
+# Agent-Dep-Guard: A Release-Age Security Tool for Dependency Updates in AI Coding Agents
 
 `agent-dep-guard` helps AI coding agents wait before installing very new
 package versions. Attackers sometimes publish a bad version and get people
