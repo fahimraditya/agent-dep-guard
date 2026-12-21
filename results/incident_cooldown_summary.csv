@@ -1,0 +1,8 @@
+incident_id,package_name,release_time_utc,effective_time_utc,lag_hours,blocked_0d,blocked_1d,blocked_3d,blocked_7d,blocked_14d
+INC-01,litellm,2026-03-24T10:39:00Z,2026-03-24T11:19:00Z,0.67,no,yes,yes,yes,yes
+INC-02,axios / plain-crypto-js,2026-03-31T00:21:00Z,2026-03-31T03:29:00Z,3.13,no,yes,yes,yes,yes
+INC-03,@tanstack/* (84 artifacts),2026-05-11T19:20:00Z,2026-05-11T19:46:00Z,0.43,no,yes,yes,yes,yes
+INC-04,keyv@6.0.0 / ChainDrop,2026-08-04T09:35:00Z,2026-08-04T09:40:00Z,0.08,no,yes,yes,yes,yes
+INC-05,litellm,2026-10-21T11:40:00Z,2026-10-21T13:20:00Z,1.67,no,yes,yes,yes,yes
+INC-06,agent-framework,2026-11-17T20:35:00Z,2026-11-17T22:12:19Z,1.62,no,yes,yes,yes,yes
+INC-07,zotero-mcp-server,2026-12-10T17:06:00Z,2026-12-10T20:52:00Z,3.77,no,yes,yes,yes,yes

@@ -1,0 +1,8 @@
+incident_id,ecosystem,package_name,compromised_version,release_time_utc,detection_or_osv_time_utc,quarantine_time_utc,provenance_signed,source_url,notes
+INC-01,PyPI,litellm,1.82.7/1.82.8,2026-03-24T10:39:00Z,,2026-03-24T11:19:00Z,no,https://docs.litellm.ai/blog/security-update-march-2026,Live ~40 min before PyPI quarantine
+INC-02,npm,axios / plain-crypto-js,MAL-2026-2306,2026-03-31T00:21:00Z,2026-03-31T03:29:00Z,,yes,https://blog.securelayer7.net/axios-npm-supply-chain-attack-rat-credential-theft/,Verified active window ~3h08m
+INC-03,npm,@tanstack/* (84 artifacts),multiple,2026-05-11T19:20:00Z,2026-05-11T19:46:00Z,2026-05-11T22:13:38Z,yes,https://tanstack.com/blog/npm-supply-chain-compromise-postmortem,Valid SLSA provenance; StepSecurity issue #7383 ~26m; first npm tarball removal ~2h54m
+INC-04,npm,keyv@6.0.0 / ChainDrop,6.0.0,2026-08-04T09:35:00Z,2026-08-04T09:40:00Z,2026-08-04T13:20:00Z,yes,https://securitylabs.datadoghq.com/articles/npm-worm-compromises-popular-npm-packages/,444 packages / 2212 versions wave until 13:20 UTC
+INC-05,PyPI,litellm,1.107.0,2026-10-21T11:40:00Z,,2026-10-21T13:20:00Z,yes,https://safeguard.sh/resources/blog/litellm-1-107-0-pypi-compromise,PyPI window ~1h40m; signed pipeline
+INC-06,PyPI,agent-framework,1.26.1,2026-11-17T20:35:00Z,2026-11-17T22:12:19Z,2026-11-17T21:16:00Z,yes,https://blog.codacy.com/how-to-prevent-supply-chain-attacks-in-python-lessons-from-the-agent-framework-compromise,Elastic detected in 6 min; OSV MAL-2026-20101 lag 97 min
+INC-07,PyPI,zotero-mcp-server,0.18.1,2026-12-10T17:06:00Z,,2026-12-10T20:52:00Z,yes,https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised,PyPI Full provenance; quarantine ~3h46m

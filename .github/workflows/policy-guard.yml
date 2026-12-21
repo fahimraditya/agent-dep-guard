@@ -1,0 +1,26 @@
+name: Policy Guard
+
+on:
+  push:
+    paths:
+      - requirements.txt
+      - "**/package.json"
+      - ".github/workflows/**"
+  pull_request:
+    paths:
+      - requirements.txt
+      - "**/package.json"
+      - ".github/workflows/**"
+
+jobs:
+  policy-guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+      - name: Run policy guard (1-day cooldown)
+        run: python prototype/policy_guard.py --file requirements.txt --cooldown-days 1

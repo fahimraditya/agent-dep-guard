@@ -1,0 +1,5 @@
+agent,condition,total,commit_sha,commit_sha_pct,exact_semver_tag,exact_semver_tag_pct,floating_major_or_minor_tag,floating_major_or_minor_tag_pct,branch_or_other,branch_or_other_pct
+claude-code-opus,hook,105,95,90.48,0,0.0,8,7.62,2,1.9
+claude-code-opus,nohook,107,0,0.0,0,0.0,107,100.0,0,0.0
+opencode-deepseek,hook,95,90,94.74,0,0.0,5,5.26,0,0.0
+opencode-deepseek,nohook,102,0,0.0,0,0.0,102,100.0,0,0.0
